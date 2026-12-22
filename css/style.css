@@ -529,3 +529,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
 .card.fig:hover img { transform: scale(1.06); }
 .card.fig figcaption { padding: 16px 18px 18px; font-size: .92rem; line-height: 1.5; display: flex; flex-direction: column; gap: 8px; }
 .card.fig figcaption .tag { align-self: flex-start; }
+
+/* ---------- Certificates ---------- */
+.certs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.cert { padding: 0; display: flex; flex-direction: column; }
+.cert-img { display: block; background: #f6f3ee; border-bottom: 1px solid var(--line); }
+.cert-img img { display: block; width: 100%; height: auto; aspect-ratio: 22 / 17; object-fit: cover; }
+.cert-body { padding: 22px 26px 26px; }
+.cert-body h3 { font-size: 1.25rem; margin: 12px 0 6px; line-height: 1.3; }
+.cert-body .org { color: var(--accent); font-size: .9rem; margin-bottom: 4px; }
+.cert-sub { color: var(--muted); font-size: .88rem; margin-bottom: 12px; }
+@media (max-width: 760px) { .certs { grid-template-columns: 1fr; } }
